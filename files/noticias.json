@@ -1,15 +1,15 @@
 [
   {
-    "titulo": "Convocatoria OSI 2027",
+    "titulo": "Resultados de Convocatoria",
     "descripcion": [
-      "Ya se encuentra abierta la convocatoria a la OSI 2027, realiza tu registro y examen de lógica ahora mismo."
+      "La convocatoria ha cerrado, mira los resultados de la primera etapa ahora mismo."
     ],
+    "icono": "bell",
     "cta": {
-      "texto": "Ir a Registro",
-      "url": "Registro.html",
+      "texto": "Ir a Resultados",
+      "url": "Results.html",
       "externo": false
-    },
-    "icono": "bullhorn"
+    }
   },
   {
     "titulo": "Mantente en contacto",
@@ -23,5 +23,5 @@
       "externo": true
     },
     "icono": "calendar"
-  }  
+  }
 ]
